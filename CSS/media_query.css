@@ -1,0 +1,153 @@
+@media screen and (max-width: 1024px) {
+  :root {
+    --px: 3rem;
+  }
+
+  header {
+    left: 0;
+    overflow: hidden;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 50;
+  }
+
+  header.active {
+    top: 25rem;
+  }
+
+  /* Small screen menu btn style */
+  .navbar-menu-btn {
+    display: block;
+    left: 1.5rem;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+
+  .navbar-brand {
+    margin-left: 4rem;
+  }
+
+  .navbar-logo {
+    width: 13rem;
+    margin-left: 3rem;
+  }
+
+  .navbar-menu-btn span {
+    background: var(--off-white);
+    display: block;
+    height: 0.2rem;
+    margin: 0.8rem;
+    width: 2.5rem;
+  }
+
+  .navbar-menu-btn .two {
+    width: 2rem;
+  }
+  .navbar-menu-btn .three {
+    width: 1.5rem;
+  }
+
+  .navbar-menu-btn.active span {
+    background: var(--light-azure);
+  }
+
+  .navbar-menu-btn.active .one {
+    transform: rotate(45deg) translateY(14px);
+  }
+
+  .navbar-menu-btn.active .two {
+    width: 0;
+  }
+
+  .navbar-menu-btn.active .three {
+    transform: rotate(-45deg) translateY(-14px);
+    width: 2.5rem;
+  }
+
+  nav {
+    left: 0;
+    position: fixed;
+    top: -25rem;
+    width: 100%;
+    z-index: 100;
+  }
+
+  nav.active {
+    top: 0;
+  }
+
+  .navbar-nav {
+    align-items: flex-start;
+    border-bottom: 1px solid var(--oxford-blue);
+    flex-direction: column;
+    height: 25rem;
+    justify-content: center;
+    padding-left: var(--px);
+  }
+
+  .navbar-nav li:not(:last-child) {
+    margin-bottom: 3rem;
+    margin-top: 0;
+  }
+
+  .navbar-form {
+    align-items: center;
+    background: var(--rich-black-fogra-29);
+    display: flex;
+    height: 100%;
+    justify-content: space-between;
+    left: var(--px);
+    margin-right: 0;
+    position: absolute;
+    right: var(--px);
+    top: 100%;
+    z-index: 100;
+  }
+
+  .navbar-form.active {
+    top: 0;
+  }
+
+  .navbar-form-search {
+    margin-right: 4rem;
+  }
+
+  .navbar-form-btn {
+    right: 8rem;
+  }
+
+  .navbar-form-close {
+    display: block;
+    opacity: 0.8;
+    padding-top: 0.4rem;
+  }
+
+  .navbar-form-close:hover {
+    opacity: 1;
+  }
+
+  .navbar-form-close ion-icon {
+    color: var(--light-azure);
+    font-size: 2rem;
+  }
+
+  .navbar-search-btn {
+    display: block;
+    margin: 0 1rem;
+    padding: 0.5rem;
+  }
+}
+
+/**
+   * BANNER SECTION RESPONSIVE
+   */
+
+.banner {
+  margin-top: 10rem;
+}
+
+.banner-card .card-title {
+  font-size: 2.5em;
+}
