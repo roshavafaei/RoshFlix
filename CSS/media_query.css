@@ -151,3 +151,188 @@
 .banner-card .card-title {
   font-size: 2.5em;
 }
+
+/* ================================
+   MOBILE - max 768px
+   ================================ */
+@media screen and (max-width: 768px) {
+
+  /* --- BANNER --- */
+  .banner-card {
+    height: 38rem;
+  }
+
+  .banner-card .card-content {
+    bottom: 3rem;
+    left: 3rem;
+    right: 3rem;
+  }
+
+  .banner-card .card-info {
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 1.2rem;
+  }
+
+  .banner-card .card-title {
+    font-size: 2em;
+  }
+
+  /* --- FILTER BAR --- */
+  .filter-bar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.5rem;
+    padding: 1.8rem 2rem;
+  }
+
+  .filter-dropdowns {
+    display: flex;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+  }
+
+  .filter-radios {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+
+  /* --- MOVIES GRID --- */
+  .movies-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+  }
+
+  /* --- CATEGORY GRID --- */
+  .category-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* --- LIVE GRID --- */
+  .live-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* --- FOOTER --- */
+  .footer-content {
+    flex-direction: column;
+    gap: 4rem;
+  }
+
+  .footer-brand {
+    margin-right: 0;
+    max-width: 100%;
+  }
+
+  .footer-links {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 3rem;
+  }
+
+  .footer-copyright {
+    flex-direction: column;
+    gap: 2rem;
+    text-align: center;
+  }
+
+  .wrapper {
+    justify-content: center;
+  }
+}
+
+/* ================================
+   SMALL MOBILE - max 480px
+   ================================ */
+@media screen and (max-width: 480px) {
+
+  :root {
+    --px: 2rem;
+  }
+
+  /* --- BANNER --- */
+  .banner-card {
+    height: 32rem;
+    border-radius: 14px;
+  }
+
+  .banner-card .card-content {
+    bottom: 2rem;
+    left: 2rem;
+    right: 2rem;
+  }
+
+  .banner-card .card-info {
+    gap: 0.8rem;
+  }
+
+  .banner-card .card-info div {
+    margin-right: 0;
+  }
+
+  .banner-card .card-title {
+    font-size: 1.8em;
+  }
+
+  /* --- FILTER BAR --- */
+  .filter-bar {
+    border-radius: 14px;
+    gap: 1.2rem;
+    padding: 1.5rem;
+  }
+
+  .filter-bar select {
+    font-size: 1.3rem;
+  }
+
+  .filter-radios label {
+    font-size: 1.3rem;
+    margin: 0 0.7rem;
+  }
+
+  /* --- MOVIES GRID: 2 columns on small phones --- */
+  .movies-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+  }
+
+  .movie-card .card-head {
+    height: 20rem;
+  }
+
+  /* --- CATEGORY GRID --- */
+  .category-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+  }
+
+  .category-card {
+    height: 12rem;
+  }
+
+  /* --- FOOTER --- */
+  .footer-links {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+  }
+
+  .footer-copyright {
+    gap: 1.5rem;
+  }
+
+  .wrapper a:not(:last-child) {
+    margin-right: 2rem;
+  }
+
+  /* --- SECTION HEADING --- */
+  .section-heading {
+    font-size: 2.2rem;
+    margin-bottom: 3rem;
+  }
+
+  /* --- LOAD MORE BTN --- */
+  .load-more {
+    padding: 1.5rem 4rem;
+    font-size: 1.4rem;
+  }
+}
