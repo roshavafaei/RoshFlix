@@ -241,16 +241,14 @@
   }
 }
 
-/* ================================
-   SMALL MOBILE - max 480px
-   ================================ */
+/* MOBILE - max 480px */
 @media screen and (max-width: 480px) {
 
   :root {
     --px: 2rem;
   }
 
-  /* --- BANNER --- */
+  /* -- BANNER -- */
   .banner-card {
     height: 32rem;
     border-radius: 14px;
@@ -274,7 +272,7 @@
     font-size: 1.8em;
   }
 
-  /* --- FILTER BAR --- */
+  /* -- FILTER BAR -- */
   .filter-bar {
     border-radius: 14px;
     gap: 1.2rem;
@@ -290,7 +288,7 @@
     margin: 0 0.7rem;
   }
 
-  /* --- MOVIES GRID: 2 columns on small phones --- */
+  /* -- MOVIES GRID: 2 columns on small phones -- */
   .movies-grid {
     grid-template-columns: repeat(2, 1fr);
     gap: 1.5rem;
@@ -300,7 +298,7 @@
     height: 20rem;
   }
 
-  /* --- CATEGORY GRID --- */
+  /* -- CATEGORY GRID -- */
   .category-grid {
     grid-template-columns: repeat(2, 1fr);
     gap: 1.5rem;
@@ -324,13 +322,13 @@
     margin-right: 2rem;
   }
 
-  /* --- SECTION HEADING --- */
+  /* -- HEADING SECTION -- */
   .section-heading {
     font-size: 2.2rem;
     margin-bottom: 3rem;
   }
 
-  /* --- LOAD MORE BTN --- */
+  /* --- Load more btn --- */
   .load-more {
     padding: 1.5rem 4rem;
     font-size: 1.4rem;
